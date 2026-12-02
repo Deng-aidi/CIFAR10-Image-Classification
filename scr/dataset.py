@@ -2,7 +2,7 @@
 """数据加载与 train / val / test 划分。
 
 要点：
-1. 本地已有解压好的 CIFAR-10，因此 download=False，避免联网。
+1. 由于本地已有解压好的 CIFAR-10，因此 download=False，避免联网。
 2. 训练集内部按 80% / 20% 划分 train / val（固定种子，保证可复现）。
 3. 训练集可选数据增强；val / test 只做确定性的缩放 + 归一化，保证评估口径稳定。
 4. 支持两种输入尺寸：
@@ -25,7 +25,6 @@ IMAGENET_STD = (0.229, 0.224, 0.225)
 class SubsetWithTransform(Dataset):
     """在指定索引子集上套用独立 transform。
 
-    为什么不用官方 Subset：官方 Subset 共用底层 dataset 的 transform，
     train / val 无法使用不同预处理；这里显式持有一份 transform 更灵活。
     """
 
