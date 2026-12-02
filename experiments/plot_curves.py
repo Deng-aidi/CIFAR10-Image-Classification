@@ -14,7 +14,7 @@ import matplotlib
 matplotlib.use('Agg')  # 无显示环境（Linux 服务器）下也能保存图片
 import matplotlib.pyplot as plt
 
-# 每组的展示名与配色，报告里保持一致
+# 每组的展示名与配色
 STYLE = {
     'A': dict(label='A: SimpleCNN (scratch)', color='#1f77b4'),
     'B': dict(label='B: ResNet18 (scratch)', color='#ff7f0e'),
