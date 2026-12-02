@@ -1,0 +1,30 @@
+# ===== 数据与权重：体积过大，不入库 =====
+data/
+checkpoints/
+*.pth
+*.pt
+
+# ===== Python 缓存 / 构建产物 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ===== 运行日志与临时产物 =====
+assets_run_log.txt
+*.log
+
+# ===== 本地临时截图（调试用，非交付物） =====
+.screenshots/
+
+# ===== 编辑器 / 操作系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== 报告文档：本仓库只放代码与实验证据，不含报告 =====
+*.doc
+*.docx
+*.pdf
+*报告*.md
