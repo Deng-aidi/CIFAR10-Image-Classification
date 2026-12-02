@@ -23,8 +23,4 @@ assets_run_log.txt
 .DS_Store
 Thumbs.db
 
-# ===== 报告文档：本仓库只放代码与实验证据，不含报告 =====
-*.doc
-*.docx
-*.pdf
-*报告*.md
+
