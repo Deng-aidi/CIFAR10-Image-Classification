@@ -6,13 +6,13 @@
     python experiments/run_advanced.py --only C D       # 只跑指定组
     python experiments/run_advanced.py --epochs 2       # 冒烟
 
-四组实验（统一配方：SGD + 余弦退火 + 早停 + AMP + seed=42 + 40k/10k 划分）：
+四组实验（统一SGD + 余弦退火 + 早停 + AMP + seed=42 + 40k/10k 划分）：
     A  SimpleCNN (32, 无增强)            —— 参数量下限 / 基线
     B  ResNet18_CIFAR (32, 从头训, 增强) —— 架构容量：A→B
     C  ResNet18 (224, ImageNet预训练)    —— 迁移学习增益：B→C
     D  MobileNetV2 (224, ImageNet预训练) —— 精度/效率权衡：C→D
 
-严谨性：训练阶段完全不碰测试集；四组全部训练结束后，才统一加载各自 best 权重，
+训练阶段完全不碰测试集；四组全部训练结束后，才统一加载各自 best 权重，
 各评估一次测试集，仅用于横向对比汇报，不回流做任何调参。
 """
 
@@ -164,7 +164,7 @@ def final_test_evaluation(results, args, device, use_amp: bool):
 
 
 def print_summary(results):
-    """打印横向对比表，报告里可直接引用。"""
+    """打印横向对比表"""
     print('\n' + '=' * 96)
     print(f'{"组":<4}{"实验":<28}{"params":>10}{"epochs":>8}'
           f'{"best_val":>10}{"test_acc":>10}{"mean_ep(s)":>11}')
@@ -178,7 +178,7 @@ def print_summary(results):
 
 
 def write_summary(results, args):
-    """把全部指标落盘成 JSON，供 plot_curves / 报告直接读取。"""
+    """把全部指标落盘成 JSON，供 plot_curves / """
     payload = {
         'seed': args.seed,
         'val_ratio': args.val_ratio,
