@@ -9,7 +9,7 @@
 | 项目 | 说明 |
 |---|---|
 | 操作系统 | Linux（阿里云 DSW，本项目实测）；Windows 亦可运行（无 GPU 时自动回退 CPU） |
-| Python | 3.10 及以上（本项目实测 3.11） |
+| Python | 3.10 及以上（本项目实测 3.12） |
 | 深度学习框架 | PyTorch ≥ 2.0 + torchvision ≥ 0.15（CUDA 版） |
 | 硬件 | 单卡 NVIDIA V100（本项目实测）；A10 等 Ampere 显卡同样适用 |
 | 其他依赖 | numpy、matplotlib、scikit-learn |
