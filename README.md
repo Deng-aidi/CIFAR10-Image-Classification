@@ -1,4 +1,4 @@
-# CIFAR-10 图像分类：四组递进对比实验
+# CIFAR-10 图像分类：四组递进对比实验设计以及可视化分析
 
 > 《当代人工智能》作业三 · PyTorch + torchvision · 单卡 NVIDIA V100 · AMP 混合精度
 
